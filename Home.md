@@ -16,13 +16,11 @@ The WDCC x SESA Hackathon Website is a collaborative initiative between two prom
 ### Web Development & Consulting Club (WDCC):
 
 WDCC is a not-for-profit organization founded by two students at the University of Auckland. The club aims to bridge the gap between university knowledge and real-world industry practices by running projects with real-world clients, generally for non-profit organizations or startups. 
-[WDCC](https://www.wdcc.co.nz/?utm_source=chatgpt.com)
-WDCC provides opportunities for students to gain industry experience through pro bono projects on website design and development. They also offer workshops and events to enhance members' skills in web development. 
 
 ### Software Engineering Students Association (SESA):
 
 SESA is the association for students and alumni of the Software Engineering programme at the University of Auckland. The association organizes and runs events for members, such as Industry Night, talks with guest speakers, career workshops, and social game nights. 
-SESA
+
 
 The collaboration between WDCC and SESA for the hackathon website leverages the strengths of both organizations:
 

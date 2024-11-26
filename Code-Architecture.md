@@ -1,67 +1,174 @@
-## Creating Components
 
-### 1. Naming Conventions
 
-Component Names: Use PascalCase for component names (including their file name). Each word starts with an uppercase letter.
+# **Code Architecture**
 
-```tsx
-// Correct
-const MyComponent = () => { ... };
+This document outlines the best practices and conventions for building and maintaining the codebase for the **WDCC x SESA Hackathon Website**. Adhering to these standards ensures a consistent, maintainable, and scalable project.
 
-// Incorrect
-const myComponent = () => { ... };
-```
 
-The exception to this is nextJS files such as `layout.tsx` and `page.tsx` etc which are required to be formatted like that to be read correctly.
+## **Creating Components**
 
-### 2. Exporting components (export default vs just export)
+### **Naming Conventions**
+- **Component Names:** Use PascalCase for component names and their corresponding file names.  
+  Each word starts with an uppercase letter.
 
-**Export default**
+  ```tsx
+  // Correct
+  const MyComponent = () => { ... };
 
-Use `export default` when it is a section or page. Or when you know you're only going to be exporting one thing from that file e.g
+  // Incorrect
+  const myComponent = () => { ... };
+  ```
 
-```tsx
-import React from 'react';
+- **Next.js Exceptions:** Files such as `layout.tsx`, `page.tsx`, and others required by Next.js should follow Next.js conventions (lowercase filenames).
 
-const test = () => {
-  return <section className="h-screen w-full">pog</section>;
-};
+---
 
-export default test;
-```
-
-This was generated from using `RAFCE` from the react snippet plugin.
-
-**Export**
-
-Use `export` when making components or a file that will contain multiple exports like a data file or const file e.g.
+### **Exporting Components**
+#### **Export Default**
+Use `export default` when:
+- The file represents a section or page.
+- Only one entity (e.g., a single component) is being exported.
 
 ```tsx
 import React from 'react';
 
-export const testcomponent = () => {
-  return <div>pog</div>;
+const Test = () => {
+  return <section className="h-screen w-full">Example</section>;
 };
 
-export const testcomponent2 = () => {
-  return <div>wow</div>;
+export default Test;
+```
+
+> This format is typically generated using the `RAFCE` snippet from the React Snippet Plugin.
+
+#### **Named Export**
+Use `export` for:
+- Utility files containing multiple exports.
+- Components that are meant to be imported alongside other exports.
+
+```tsx
+import React from 'react';
+
+export const TestComponent = () => {
+  return <div>Example 1</div>;
 };
 
-export const testcomponent3 = () => {
-  return <div>hello</div>;
+export const TestComponent2 = () => {
+  return <div>Example 2</div>;
+};
+
+export const TestComponent3 = () => {
+  return <div>Example 3</div>;
 };
 ```
 
-This was generated from using `RAFC` from the react snippet plugin.
+> This format is typically generated using the `RAFC` snippet from the React Snippet Plugin.
 
-### 3. File Structure
+---
 
-Check [file structure](./STRUCTURE.md)
+## ** File Structure**
 
-### 4. Git Practicies
+Refer to the [[File Structure|File-Structure]] for an overview of the directory organization, including where to place components, assets, and utilities.
 
-After developing please check out our [Git Practicies!](./GIT.md)
+---
 
-# Questions
+## **Styling**
 
-If you have any further questions feel free to ping Anton for technical questions or Tony for non-technical questions!
+### **DaisyUI**
+- Use DaisyUI components wherever possible to maintain design consistency and reduce custom CSS.
+### **Reusable Components with CLSX & Tailwind merge**
+- In the components/typography.ts file there are common components for headers such as H1, H2 and P as shown below.
+
+```tsx
+import React from 'react';
+import { cn } from '@/lib/clsx';
+
+interface TypograpgyProps {
+  children: React.ReactNode;
+  className?: string;
+}
+
+export const H1: React.FC<TypograpgyProps> = ({ children, className }) => {
+  return <div className={cn('text-5xl font-bold', className)}>{children}</div>;
+};
+
+export const H2: React.FC<TypograpgyProps> = ({ children, className }) => {
+  return <div className={cn('text-4xl font-bold', className)}>{children}</div>;
+};
+
+export const H3: React.FC<TypograpgyProps> = ({ children, className }) => {
+  return <div className={cn('text-3xl font-bold', className)}>{children}</div>;
+};
+
+//feel free to add more common styles here. - Anton
+
+```
+
+We are using CSLX & Tailwind merge to allow usto overwrite / merge new classes onto these components as shown below.
+
+```tsx
+<H2 className="mb-4">
+        {place} - {teamName}
+</H2>
+```
+This will inherit the H2 classes as well as applying mb-4.
+
+---
+
+## **4. Animations**
+
+Use **Framer Motion** for animations:
+- Define animations in the component where they're used for clarity.
+- Reuse animation variants for consistency across the website.
+
+```tsx
+import { motion } from 'framer-motion';
+
+const TestComponent = () => {
+  return (
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.5 }}
+    >
+      Animated Component
+    </motion.div>
+  );
+};
+```
+
+Docs found [[Here|https://motion.dev/docs]]
+
+
+
+## **5. Git Practices**
+
+Before pushing your code, ensure that:
+- Branching and commit messages follow the [[Git-Workflows|Git-Workflows]].
+- Changes are formatted with Prettier (`pnpm format`).
+- Pull requests include clear descriptions and relevant reviewers.
+
+
+
+## **6. TypeScript**
+
+- Always type your props and state.
+- Use interfaces for defining props and shared types.
+
+```tsx
+interface TestProps {
+  title: string;
+}
+
+const TestComponent: React.FC<TestProps> = ({ title }) => {
+  return <h1>{title}</h1>;
+};
+```
+
+
+
+## **7. Questions**
+
+For technical questions, contact **Anton**.  
+For non-technical queries, reach out to **Tony**.  
+

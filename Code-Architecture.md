@@ -77,7 +77,12 @@ Refer to the [[File Structure|File-Structure]] for an overview of the directory 
 ### **DaisyUI**
 - Use DaisyUI components wherever possible to maintain design consistency and reduce custom CSS.
 ### **Reusable Components with CLSX & Tailwind merge**
-- In the components/typography.ts file there are common components for headers such as H1, H2 and P as shown below.
+
+- In the components/typography.ts file, we define reusable components for common typography elements such as H1, H2, and P. A frequent challenge with reusable components is the need to customize or override styles for specific instances without modifying every instance of that component.
+
+- For example, you might want to add a bottom margin to one instance of an H2 while keeping other H2 components unchanged. Traditionally, this would require creating a unique component for that specific use case, leading to redundancy and clutter.
+
+- To address this, we leverage the power of CLSX and Tailwind Merge. These tools allow us to dynamically merge and override Tailwind CSS classes, enabling customization of individual instances while retaining the benefits of reusable components. This approach ensures flexibility, scalability, and cleaner code.
 
 ```tsx
 import React from 'react';
@@ -111,7 +116,7 @@ We are using CSLX & Tailwind merge to allow usto overwrite / merge new classes o
         {place} - {teamName}
 </H2>
 ```
-This will inherit the H2 classes as well as applying mb-4.
+This will inherit the H2 classes as well as applying mb-4 without affecting every H2.
 
 ---
 

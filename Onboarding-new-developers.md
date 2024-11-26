@@ -1,5 +1,7 @@
 # Development Guide
 
+This page aims to help new developers get setup to contribute to the project!
+
 ## Prerequisites
 
 Here are some prerequisite software to install before developing! This guide assumes you're using VSCODE as your IDE. (Sorry if you're using something else! :sob:)
@@ -52,4 +54,24 @@ Just type `rafc` for components or `rafce` for pages in a new tsx file and you'r
 
 Hopefully you have an icon theme installed it makes navigating folders a lot easier!
 ![image](https://github.com/user-attachments/assets/99910faa-639f-462c-aaf2-9ca7a121fcc4)
+
+# Getting started.
+
+After installing the pre-requisites you can now clone & run the application!
+
+```bash
+# cloning the project
+git clone https://github.com/sesauoa/wdccxsesahackathon.com.git.
+
+# change directory
+cd .\wdccxsesahackathon.com\
+
+# install dependencies
+pnpm install
+
+# run development server
+pnpm run dev
+```
+
+
 

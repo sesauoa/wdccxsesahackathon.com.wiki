@@ -32,23 +32,20 @@ SESA: https://sesa.org.nz/
 ## Quick Links
 Here are some key sections of this wiki to help you get started:
 
-Project Requirements
+### [[Project Requirements|Project-Requirements]]
 Understand the goals, features, and expectations for the website.
 
-Tech Stack
+### [[Tech Stack|Tech-stack]]
 Explore the technologies used in the project and why they were chosen.
 
-Git Workflow
+### [[Git Workflow|Git-Workflows]]
 Learn about the branching strategy, commit practices, and merge policies.
 
-File Structure
+### [[File Structure|File Structure]]
 Familiarize yourself with the project’s organization and key files.
 
-Codebase Explanation
-Dive into specific parts of the codebase that require detailed clarification.
+### [[Code Architecture|Code Architecture]]
+Familiarize yourself with the project’s code organization and practices.
 
-FAQs
-Find answers to common questions about setting up and working with the code.
-
-Onboarding Guide
+### [[Onboarding New Developers |Onboarding New Developers]]
 A step-by-step guide for new developers joining the project.

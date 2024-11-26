@@ -77,6 +77,7 @@ Refer to the [[File Structure|File-Structure]] for an overview of the directory 
 ### **DaisyUI**
 - Use DaisyUI components wherever possible to maintain design consistency and reduce custom CSS.
 ### **Reusable Components with CLSX & Tailwind merge**
+- This section outlines how we can make reusable components & how we overcome not being able to make custom instances of components. An example is given down below.
 
 - In the components/typography.ts file, we define reusable components for common typography elements such as H1, H2, and P. A frequent challenge with reusable components is the need to customize or override styles for specific instances without modifying every instance of that component.
 

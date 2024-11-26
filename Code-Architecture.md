@@ -66,7 +66,7 @@ export const TestComponent3 = () => {
 
 ---
 
-## ** File Structure**
+## **File Structure**
 
 Refer to the [[File Structure|File-Structure]] for an overview of the directory organization, including where to place components, assets, and utilities.
 
@@ -115,7 +115,7 @@ This will inherit the H2 classes as well as applying mb-4.
 
 ---
 
-## **4. Animations**
+## **Animations**
 
 Use **Framer Motion** for animations:
 - Define animations in the component where they're used for clarity.
@@ -141,7 +141,7 @@ Docs found [[Here|https://motion.dev/docs]]
 
 
 
-## **5. Git Practices**
+## **Git Practices**
 
 Before pushing your code, ensure that:
 - Branching and commit messages follow the [[Git-Workflows|Git-Workflows]].
@@ -150,7 +150,7 @@ Before pushing your code, ensure that:
 
 
 
-## **6. TypeScript**
+## **TypeScript**
 
 - Always type your props and state.
 - Use interfaces for defining props and shared types.
@@ -167,7 +167,7 @@ const TestComponent: React.FC<TestProps> = ({ title }) => {
 
 
 
-## **7. Questions**
+## **Questions**
 
 For technical questions, contact **Anton**.  
 For non-technical queries, reach out to **Tony**.  

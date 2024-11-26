@@ -5,10 +5,10 @@ This page details the technologies and tools used in building and maintaining th
 # Frontend
 Frameworks and Libraries
 ### Next.js:
-A React-based framework for building fast, server-rendered React applications with excellent developer experience.
+A React-based framework for building fast, server-rendered React applications.
 
 ### React:
-A JavaScript library for building dynamic user interfaces. Provides the foundation for the website's interactive components.
+A JavaScript library for building dynamic user interfaces.
 
 ### Tailwind CSS:
 A utility-first CSS framework for rapid and customizable UI design. Ensures a consistent and modern design system.

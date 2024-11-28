@@ -119,7 +119,6 @@ We are using CSLX & Tailwind merge to allow usto overwrite / merge new classes o
 ```
 This will inherit the H2 classes as well as applying mb-4 without affecting every H2.
 
----
 
 ## **Animations**
 
@@ -146,6 +145,9 @@ const TestComponent = () => {
 Docs found [[Here|https://motion.dev/docs]]
 
 
+## **Data**
+
+Since we do not have a backend, all of our data will be stored in the data directory. It's good practice to abstract hardcoded text into an exported const located in separate type script file as it allows us to easily edit the text & allows for easier backend integration later if we do decide to add some sort of CMS. 
 
 ## **Git Practices**
 
